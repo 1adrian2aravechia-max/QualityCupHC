@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "0d8bb5a4-612f-4118-964d-702ed16d3f08",
+      "name": "Analista Qualidade",
+      "username": "analista qualidade",
+      "team": "Guardiões da Qualidade",
+      "role": "quality",
+      "salt": "1d1ec52f3058e013694eb95c4684cdee",
+      "passwordHash": "0a7e0405ce23e01c472aec4e31a54c3d02cea3868725e9dfaa62d212d275b016",
+      "createdAt": "2026-06-07T16:33:40.261Z",
+      "updatedAt": "2026-06-07T16:33:40.262Z"
+    }
+  ],
+  "stickers": [],
+  "audit": []
+}
